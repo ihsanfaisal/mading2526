@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mading Kelas X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📌 Mading Kelas X</h1>
+        <p class="subtitle">Kirim pesan, motivasi, curhat, dll secara realtime</p>
+
+        <!-- Form untuk mengirim pesan -->
+        <div class="form-pesan">
+            <input type="text" id="nama" placeholder="Nama kamu..." required>
+            <textarea id="pesan" placeholder="Tulis pesanmu di sini..." rows="3" required></textarea>
+
+            <button id="tombol" onclick="simpanPesan()">Kirim Pesan</button>
+        </div>
+
+        <!-- Mading tempat menampilkan pesan (sticky note) -->
+        <div class="papan-mading" id="papan">
+            <p class="loading">Menghubungkan ke papan mading di firestore...</p>
+        </div>
+    </div>
+
+    <script src="main.js" type="module"></script>
+</body>
+</html>
